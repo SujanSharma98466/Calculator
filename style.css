@@ -1,0 +1,112 @@
+
+.container {
+  height: 500px;
+  width: 400px;
+  background-color: #db7093;
+  margin: 100px 0 0 500px;
+  padding: 50px;
+  border-radius: 35px;
+box-shadow: 10px 10px 5px rgba(0, 0, 0, 0.4);
+
+}
+.display {
+  height: 40px;
+  width: 350px;
+  background-color: white;
+  border: 1px solid;
+  border-radius: 15px;
+  margin-left: 25px;
+}
+.firstrow,
+.secondrow,
+.thirdrow,
+.fourthrow,
+.fifthrow {
+  width: 300px;
+  display: flex;
+  justify-content: space-between;
+  margin: 30px 0 0 50px;
+}
+.c,
+.a,
+.percentage,
+.slash,
+.seven,
+.eight,
+.nine,
+.star,
+.four,
+.five,
+.six,
+.minus,
+.one,
+.two,
+.three,
+.plus,
+.dot,
+.equalto {
+  height: 60px;
+  width: 60px;
+  border: none;
+  border-radius: 50%;
+}
+.zero {
+  height: 60px;
+  width: 150px;
+  border: none;
+  border-radius: 35px;
+}
+.zero,
+.one,
+.two,
+.three,
+.four,
+.five,
+.six,
+.seven,
+.eight,
+.nine,
+.dot {
+  color: white;
+  font-size: 20px;
+  font-weight: 500;
+  background-color: #505050;
+}
+.c,
+.a,
+.percentage,
+.slash,
+.star,
+.minus,
+.plus,
+.equalto {
+  color: white;
+  font-size: 20px;
+  font-weight: 500;
+  background-color: orange;
+}
+.zero:hover,
+.one:hover,
+.two:hover,
+.three:hover,
+.four:hover,
+.five:hover,
+.six:hover,
+.seven:hover,
+.eight:hover,
+.nine:hover,
+.dot:hover {
+  background-color: rgba(175, 20, 20, 0.788);
+  cursor: pointer;
+}
+.c:hover,
+.a:hover,
+.percentage:hover,
+.slash:hover,
+.star:hover,
+.minus:hover,
+.plus:hover,
+.equalto:hover{
+    background-color: #cea497;
+    cursor: pointer;
+}
